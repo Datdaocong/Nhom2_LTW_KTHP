@@ -82,7 +82,7 @@ const AdminShowtimesPage = () => {
         body: {
           movie: formData.movie,
           room: formData.room,
-          startTime: new Date(formData.startTime).toISOString(),
+          startTime: new Date(`${formData.startTime}+07:00`).toISOString(),
           price: Number(formData.price),
           vipPrice: Number(formData.vipPrice)
         }
