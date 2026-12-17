@@ -76,7 +76,7 @@ export const getRevenueStats = async (req, res, next) => {
       ])
     ]);
 
-    const summary = byMovie.reduce(
+    const summary = byDay.reduce(
       (acc, item) => ({
         totalRevenue: acc.totalRevenue + item.totalRevenue,
         totalTickets: acc.totalTickets + item.totalTickets,
